@@ -36,4 +36,8 @@ public class ItemRepository {
     public void deleteById(Long id) {
         items.remove(id);
     }
+    public void clear() {
+        items.clear();
+        counter.set(0);
+    }
 }
