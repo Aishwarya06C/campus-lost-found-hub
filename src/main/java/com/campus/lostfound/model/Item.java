@@ -7,6 +7,7 @@ public class Item {
     private String description;
     private String location;
     private String status;
+    private String category;
 
     public Item() {
     }
@@ -59,5 +60,12 @@ public class Item {
     public void setStatus(String status) {
         this.status = status;
     }
-}
 
+    public String getCategory() {
+        return category;
+    }
+
+    public void setCategory(String category) {
+        this.category = category;
+    }
+}
